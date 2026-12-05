@@ -1,0 +1,21 @@
+{
+  "purchase_price": 325000,
+  "monthly_rent": 2400,
+  "down_payment_pct": 0.25,
+  "interest_rate": 0.0675,
+  "loan_years": 30,
+  "closing_costs": 9000,
+  "rehab_costs": 5000,
+  "property_tax_annual": 3900,
+  "insurance_annual": 1500,
+  "hoa_monthly": 0,
+  "vacancy_rate": 0.05,
+  "maintenance_rate": 0.05,
+  "capex_rate": 0.05,
+  "management_rate": 0.08,
+  "appreciation_rate": 0.03,
+  "rent_growth_rate": 0.025,
+  "expense_growth_rate": 0.025,
+  "selling_cost_rate": 0.06,
+  "hold_years": 10
+}
